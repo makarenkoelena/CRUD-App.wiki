@@ -1,0 +1,1 @@
+![](https://github.com/makarenkoelena/CRUD-App/blob/master/meanApp/src/img/page3.png)
